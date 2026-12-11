@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A string outside the image of graph encoding gives a negative instance. Empty graphs, loops, parallel edges and disconnected graphs are all permitted as well-formed inputs.",
+      "clause": "general-decision-question",
+      "conclusion": "The target asserts the positive NP-hardness proposition and equates source-language membership with membership in the encoded representability language.",
+      "definitions": "The field has four elements and is unique up to isomorphism. The language accepts exactly the encodings of graphs whose Chow matroids have a representation over that field.",
+      "dependencies": "The target uses the stated graph encoding, representation and NP predicates. Field isomorphisms preserve the existence of the required matrix.",
+      "hypotheses": "Membership in NP is the premise on the source language. The reduction target allows all finite multigraphs, including instances outside the restricted flow theorem.",
+      "nonvacuity": "A four-element field exists. The empty graph gives a positive graph instance, and the graph in Example Six Point Eight, item four, gives a negative graph instance over that field.",
+      "quantifiers": "The field witness is outside the universal quantifier over binary languages. For every language satisfying the NP predicate, there is a reduction that works for every input string.",
+      "scope_and_credit": "Question Nine Point Three on printed page thirty-nine is Sayantan Ganguly’s original complexity question. Ian Holyer’s cited edge-colouring result supplies the comparison.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equal endpoints give loops, different edges may have the same endpoints, and vertices may have no incident edge. An empty vertex set allows the edgeless graph.",
+      "clause": "finite-multigraphs",
+      "conclusion": "The graph type gives input data for undirected multigraphs. Interchanging the two endpoints preserves the component and cycle tests.",
+      "definitions": "A graph consists of separate finite vertex and edge index sets and two endpoint maps. Each edge retains its own identity.",
+      "dependencies": "Section Two, subsection Four sets the graph convention. Corollary Three Point Five extends the Chow construction to graphs with loops.",
+      "hypotheses": "The endpoint maps have no injectivity, distinctness, connectedness or simplicity condition. The component predicate uses equality of sides at both endpoints.",
+      "nonvacuity": "The domain includes ordinary simple graphs as well as graphs such as one vertex with one loop and two vertices with parallel edges.",
+      "quantifiers": "Every finite multigraph has a labeling by finite vertex and edge sets. The graph witness ranges over all such labels and endpoint maps.",
+      "scope_and_credit": "The graph domain implements Ganguly’s convention for the general complexity question. The loopless hypothesis appears in the background flow theorem.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An isolated vertex counts as a tree. A loop contributes two incidences to its vertex, and two distinct parallel edges can form a two-edge cycle.",
+      "clause": "chow-independence",
+      "conclusion": "The corrected Chinese paragraph and English original both give the equivalence in Definition Two Point Ten. Independence holds exactly when each selected component is a tree or has one cycle with odd starred parity.",
+      "definitions": "Each edge is absent, selected unstarred or selected starred. The selected components use the spanning graph. A cycle is a nonempty connected edge set with degree two at each incident vertex.",
+      "dependencies": "Finite filters and powersets select components and cycles. The condition counts the starred edges on the unique cycle and requires an odd count.",
+      "hypotheses": "Admissibility permits at most one signed copy per edge. Tree and unicyclic alternatives are evaluated separately for each connected component.",
+      "nonvacuity": "The empty selection is independent. A sole selected loop makes a good unicyclic component exactly when its selected copy is starred.",
+      "quantifiers": "For each admissible signed choice, the criterion checks the component of every vertex and the starred parity on the unique cycle of a unicyclic component.",
+      "scope_and_credit": "The signed-edge construction is due to Chow. Ganguly states the criterion in Definition Two Point Ten and proves the extension to looped graphs in Corollary Three Point Five.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Rank zero uses the empty row family and the empty minor, whose determinant is one. Permuting the selected columns preserves the test for a nonzero determinant.",
+      "clause": "isotropic-representation",
+      "conclusion": "All alternating pairings vanish. For each admissible rank-sized column selection the square minor has nonzero determinant exactly when the corresponding selection is Chow independent.",
+      "definitions": "The two columns for an edge have Boolean marks. A maximal Chow independent size sets the row count, and linear independence of those rows means full row rank.",
+      "dependencies": "Definition Two Point Nine specifies the isotropic matrix and the basis-minor equality. Lemma Two Point Twelve identifies the rank from the Chow independent sets.",
+      "hypotheses": "Injectivity of the edge-index map selects at most one of the two columns of each edge. The column marks encode exactly those edge selections.",
+      "nonvacuity": "The empty graph has a zero-row representation. For general graphs, the maximum is taken over a finite collection containing the empty selection.",
+      "quantifiers": "For a graph there exist a rank and a matrix. The alternating row pairing must vanish for every pair of rows and the minor condition applies to every admissible rank-sized choice.",
+      "scope_and_credit": "These are the representation conventions used by Ganguly for the graphical symplectic matroids introduced by Chow.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero counts have a readable delimiter. Loops repeat the same endpoint within a pair, and parallel edges retain separate pairs in the list.",
+      "clause": "explicit-incidence-encoding",
+      "conclusion": "The image of encoding is the class of well-formed graph strings. The unary explicit list and ordinary lists with binary endpoint labels are polynomially interchangeable with explicit vertices.",
+      "definitions": "A unary number consists of that many true bits followed by one false delimiter. The endpoint pairs appear in the order of the edge indices.",
+      "dependencies": "Unary counts and labels have polynomial length for an explicit vertex and edge listing. If a binary count implicitly records isolated vertices, deleting those vertices and renumbering incident vertices preserves representability.",
+      "hypotheses": "The graph is given explicitly by finite counts and its edge endpoints. Input labels can be relabeled consecutively in polynomial time for explicit graph presentations.",
+      "nonvacuity": "The empty graph encodes as two delimiters. Counts and endpoint indices are bounded by the size of the explicit vertex and edge presentation.",
+      "quantifiers": "Each labeled graph yields a binary encoding by one vertex count, one edge count, and one endpoint pair for every edge label.",
+      "scope_and_credit": "The encoding formalizes the decision input from Ganguly’s question. It allows all finite multigraphs and imposes no flow or connectivity assumption.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The time bound is defined at input length zero. The unary length prefix separates the input from its certificate. Malformed graph outputs are negative strings, and a fixed negative graph can replace them if well-formed outputs are required.",
+      "clause": "np-verification-and-reductions",
+      "conclusion": "For each input a bounded accepting certificate exists exactly for source-language members. The reduction preserves membership in both directions for the target representability language.",
+      "definitions": "A deterministic machine with finitely many states works on bits and blanks. Its step bound is a constant times a fixed power of one plus the input length. At halt its right tape starts with the output bits and contains only blanks after those bits.",
+      "dependencies": "The final clause uses the explicit graph encoding and the matrix representation predicate. The certificate and reduction clauses express the standard many-one interpretation of NP-hardness.",
+      "hypotheses": "The verifier decides certificate acceptance in polynomial time, and certificates have a polynomial length bound in the source input length. The reduction has its own polynomial time bound.",
+      "nonvacuity": "Polynomial-time machines recognize the empty and universal languages with constant decisions by scanning to the first blank and placing their answer there. Standard deterministic tape models can write the same output convention with polynomial overhead.",
+      "quantifiers": "Each NP language has a verifier with a polynomial certificate bound. The target quantifies over every such language and permits a separate reduction for each language.",
+      "scope_and_credit": "Ganguly asks about the complexity of the unrestricted decision problem in Question Nine Point Three. The explicit polynomial-time reductions give the corresponding positive proposition.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "15a8e20b8e13857c2c84cf9565709100352ae92fa87f117e2ee53894dd5e9cf4",
+  "repository": "lean4human/L4H-20261211-152134-2918-QuaternaryGraphicalSymplecticMatroidRepresentabilityHardness",
+  "reviewer_operation": "site-review-jqYdbQDKJfRGbxjumM65LtQrDdjZeY2GdCaIX95AdW4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The question in the fixed paper asks whether deciding four-element-field representability of Chow graphical symplectic matroids is NP-hard on the full multigraph class. The clauses cover the input class, the signed independence equivalence in both readings, the isotropic matrix criterion including exact admissible bases, the explicit graph encoding and the universal reduction obligation. Ganguly’s Theorem Six Point Two concerns the loopless class with no pair of vertex-disjoint cycles. The example of a nonrepresentable graph with a nowhere-zero four-flow exhibits the scope of the matrix predicate. The manuscript presents the restricted equivalence and Holyer’s cubic graph edge-colouring theorem as context for the general decision question.",
+  "source_digest": "d4369fa372e915e6a31cb5935cce1c3daaf600eb95d1361afbdb13ff58f161f5",
+  "target_id": "proposition"
+}
