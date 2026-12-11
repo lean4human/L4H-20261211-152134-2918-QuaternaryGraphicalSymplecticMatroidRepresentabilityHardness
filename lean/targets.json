@@ -31,8 +31,8 @@
         "locator": "Section Nine, Question Nine Point Three, printed page Thirty-Nine. Definitions Two Point Nine and Two Point Ten and Theorem Six Point Two supply the cited definitions and restricted equivalence.",
         "path": "README.md",
         "prior_credit": "Sayantan Ganguly posed the general decision-complexity question. Timothy Y. Chow introduced graphical symplectic matroids, and P. Sarvepalli posed the broader representability problem. Ganguly proves the restricted flow equivalence in Theorem Six Point Two and cites Ian Holyer for the complexity of cubic graph edge colouring.",
-        "revision": "07041d064a9ccb11c452340c28a241da4e5f0c00",
-        "sha256": "a994348a8f885980dbc5587945be344d1a14a50e647f7c23314eec8e46ff47ff"
+        "revision": "15de2ccee516056e805d5493087527a2906ed978",
+        "sha256": "d4369fa372e915e6a31cb5935cce1c3daaf600eb95d1361afbdb13ff58f161f5"
       },
       "state": "preparing",
       "target_digest": "06bbe2793c11d123c48b71f9d7b8214ff723cd524f2e18e56a3789237716f371"
