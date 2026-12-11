@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-152134-2918-QuaternaryGraphicalSymplecticMatroidRepresentabilityHardness",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For an arbitrary finite multigraph \\(G\\), let \\(\\mathcal S(G)\\) be Chow's graphical symplectic matroid. Is it NP-hard to decide whether \\(\\mathcal S(G)\\) is representable over the four-element field \\(\\mathbb F_4\\)? Ganguly cites the NP-completeness of deciding whether a cubic graph admits a proper \\(3\\)-edge-colouring as a point of comparison.",
+          "title": "Is deciding graphical symplectic matroid representability over the four-element field NP-hard?",
+          "value": "This asks for the computational complexity of deciding four-element-field representability for Chow graphical symplectic matroids on arbitrary finite multigraphs, with cubic edge-colourability as the cited hardness benchmark."
+        },
+        "zh": {
+          "statement": "对任意有限多重图 \\(G\\)，令 \\(\\mathcal S(G)\\) 表示 Chow 的图辛拟阵。判定 \\(\\mathcal S(G)\\) 能否在四元域 \\(\\mathbb F_4\\) 上表示，是否为 NP 困难？作为对照，Ganguly 引用了立方图能否正确地用三种颜色进行边着色的判定问题，该问题已知为 NP 完全。",
+          "title": "判定图辛拟阵在四元域上的可表示性是否为 NP 困难？",
+          "value": "本题询问任意有限多重图的 Chow 图辛拟阵四元域可表示性判定的计算复杂度，并以立方图边着色问题作为原文引用的困难性基准。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Sayantan Ganguly"
+        ],
+        "locator": "Section Nine, Question Nine Point Three, printed page Thirty-Nine. Definitions Two Point Nine and Two Point Ten and Theorem Six Point Two supply the cited definitions and restricted equivalence.",
+        "path": "README.md",
+        "prior_credit": "Sayantan Ganguly posed the general decision-complexity question. Timothy Y. Chow introduced graphical symplectic matroids, and P. Sarvepalli posed the broader representability problem. Ganguly proves the restricted flow equivalence in Theorem Six Point Two and cites Ian Holyer for the complexity of cubic graph edge colouring.",
+        "revision": "07041d064a9ccb11c452340c28a241da4e5f0c00",
+        "sha256": "a994348a8f885980dbc5587945be344d1a14a50e647f7c23314eec8e46ff47ff"
+      },
+      "state": "preparing",
+      "target_digest": "06bbe2793c11d123c48b71f9d7b8214ff723cd524f2e18e56a3789237716f371"
+    }
+  }
 }
